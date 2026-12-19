@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: p-w-n-ctf
+name: P.W.N
+country: DE
+organizer:
+  name: HCTF
+  website: https://h-brs.de/
+website: https://uni.hctf.fun/
+description: P.W.N is a capture-the-flag competition organised by HCTF. The archive contains 1 edition(s), from 2018 to 2018.
+metadata:
+  established_year: 2018
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/159/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 639
+  url: https://ctftime.org/event/639/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/P.W.N
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
