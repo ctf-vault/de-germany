@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: cscg-ctf-2026
+competition_id: cscg-ctf
+year: 2026
+name: CSCG 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-03-01'
+  end: '2026-05-01'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime event 2907
+  url: https://ctftime.org/event/2907/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSCG/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
