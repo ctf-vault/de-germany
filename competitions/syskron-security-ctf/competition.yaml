@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: syskron-security-ctf
+name: Syskron Security
+country: DE
+organizer:
+  name: syssec
+  website: null
+website: https://ctf2020.syskron-security.com/
+description: Syskron Security is a capture-the-flag competition organised by syssec. The archive contains 1 edition(s), from 2020 to 2020.
+metadata:
+  established_year: 2020
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/373/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1148
+  url: https://ctftime.org/event/1148/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SyskronSecurity
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
