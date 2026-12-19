@@ -1,0 +1,62 @@
+schema_version: '1.0'
+id: hacklu-ctf
+name: Hack.lu
+country: DE
+organizer:
+  name: FluxFingers
+  website: null
+website: https://flu.xxx/
+description: Hack.lu is a capture-the-flag competition organised by FluxFingers. The archive contains 9 edition(s), from 2018 to 2026.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/8/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 699
+  url: https://ctftime.org/event/699/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 830
+  url: https://ctftime.org/event/830/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1142
+  url: https://ctftime.org/event/1142/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1452
+  url: https://ctftime.org/event/1452/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1727
+  url: https://ctftime.org/event/1727/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1921
+  url: https://ctftime.org/event/1921/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2438
+  url: https://ctftime.org/event/2438/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2842
+  url: https://ctftime.org/event/2842/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3207
+  url: https://ctftime.org/event/3207/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Hack.lu
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
