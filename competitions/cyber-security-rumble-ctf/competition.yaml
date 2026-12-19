@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: cyber-security-rumble-ctf
+name: CyberSecurityRumble
+country: DE
+organizer:
+  name: RedRocket
+  website: https://h-brs.de/
+website: https://quals.rumble.host/
+description: CyberSecurityRumble is a capture-the-flag competition organised by RedRocket. The archive contains 5 edition(s), from 2020 to 2024.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/159/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1057
+  url: https://ctftime.org/event/1057/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1429
+  url: https://ctftime.org/event/1429/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1665
+  url: https://ctftime.org/event/1665/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1942
+  url: https://ctftime.org/event/1942/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2224
+  url: https://ctftime.org/event/2224/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CyberSecurityRumble
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
