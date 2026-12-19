@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: hxp-ctf-2025
+competition_id: hxp-ctf
+year: 2025
+name: hxp 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-12-27'
+  end: '2025-12-29'
+statistics:
+  participant_count: 263
+  challenge_count: null
+references:
+- title: CTFtime event 2924
+  url: https://ctftime.org/event/2924/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/hxp/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

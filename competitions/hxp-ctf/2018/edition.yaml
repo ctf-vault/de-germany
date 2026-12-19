@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: hxp-ctf-2018
+competition_id: hxp-ctf
+year: 2018
+name: hxp 2018
+status: completed
+verification: verified
+dates:
+  start: '2018-12-07'
+  end: '2018-12-09'
+statistics:
+  participant_count: 107
+  challenge_count: null
+references:
+- title: CTFtime event 647
+  url: https://ctftime.org/event/647/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/hxp/2018
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
