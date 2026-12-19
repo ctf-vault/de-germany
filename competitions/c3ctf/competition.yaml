@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: c3ctf
+name: C3CTF
+country: DE
+organizer:
+  name: Eat, Sleep, Pwn, Repeat
+  website: null
+website: https://2019.ctf.link/
+description: C3CTF is a capture-the-flag competition organised by Eat, Sleep, Pwn, Repeat. The archive contains 3 edition(s), from 2017 to 2019.
+metadata:
+  established_year: 2017
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/120/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 544
+  url: https://ctftime.org/event/544/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 718
+  url: https://ctftime.org/event/718/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 825
+  url: https://ctftime.org/event/825/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/C3CTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
