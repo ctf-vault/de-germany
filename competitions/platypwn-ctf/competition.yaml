@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: platypwn-ctf
+name: Platypwn
+country: DE
+organizer:
+  name: Platypwnies
+  website: https://hpi.de/
+website: https://platypwn.ctf.platypwnies.de/
+description: Platypwn is a capture-the-flag competition organised by Platypwnies. The archive contains 4 edition(s), from 2023 to 2026.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/979/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2082
+  url: https://ctftime.org/event/2082/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2407
+  url: https://ctftime.org/event/2407/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2606
+  url: https://ctftime.org/event/2606/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3082
+  url: https://ctftime.org/event/3082/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Platypwn
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

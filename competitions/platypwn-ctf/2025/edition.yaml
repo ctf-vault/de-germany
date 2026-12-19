@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: platypwn-ctf-2025
+competition_id: platypwn-ctf
+year: 2025
+name: Platypwn 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-11-15'
+  end: '2025-11-16'
+statistics:
+  participant_count: 144
+  challenge_count: null
+references:
+- title: CTFtime event 2606
+  url: https://ctftime.org/event/2606/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Platypwn/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
