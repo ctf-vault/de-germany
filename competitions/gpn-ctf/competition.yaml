@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: gpn-ctf
+name: GPN
+country: DE
+organizer:
+  name: KITCTF
+  website: https://www.kit.edu/
+website: https://gpn24.ctf.kitctf.de/
+description: GPN is a capture-the-flag competition organised by KITCTF. The archive contains 3 edition(s), from 2024 to 2026.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/854/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2257
+  url: https://ctftime.org/event/2257/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2694
+  url: https://ctftime.org/event/2694/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3041
+  url: https://ctftime.org/event/3041/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GPN
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
